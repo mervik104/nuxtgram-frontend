@@ -1,0 +1,1 @@
+import{_ as t}from"./BI8J2Kkt.js";import{_ as r}from"./DlAUqK2U.js";import{o as e,d as n}from"./DTqRA1zZ.js";import"./CKqFKxX8.js";import"./DtNt2nW7.js";const _={};function c(s,m){const o=t;return e(),n(o,{type:"following"})}const l=r(_,[["render",c]]);export{l as default};
